@@ -53,14 +53,16 @@ All tutorials can be built on Windows ~~, Linux, and MAC~~:
 
 ## Building on Windows
 
+Follow these steps if you would like to checkout the completed source code and to play with each tutorial. We will be building this repository based on the tutorials.
+
 1.  Updating your drivers should be easy. Just go to NVIDIA’s or AMD’s website and download the drivers. If unsure about your GPU model : Control Panel -> System and Security -> System -> Device Manager -> Display adapter. If you have an integrated Intel GPU, drivers are usually provided by your OEM (Dell, HP, …).
 2.  We suggest using Visual Studio 2010+ Express as a compiler. You can download it for free here.
 3.  Check out the source code, for instance in `C:\Users\XYZ\Projects\OpenGLTutorials\`.
-4.  Open `C:\Users\XYZ\Projects\OpenGLTutorials\`. You will see a `Tutorials.sln` file : open it with Visual Studio.
-5.  In the Build menu, click Build All. Every tutorial and dependency will be compiled. Each executable will also be copied back into `C:\Users\XYZ\Projects\OpenGLTutorials\` . Hopefuly no error occurs.
-6.  Open C:\Users\XYZ\Projects\OpenGLTutorials\playground, and launch playground.exe. A black window should appear.
+4.  Open `C:\Users\XYZ\Projects\OpenGLTutorials\`. You will see a `OpenGLTutorials.sln` file : open it with Visual Studio.
+5.  In the Build menu, click Build All. Hopefuly no error occurs.
+6.  Set playground as the default start up project by right clicking it and selecting the option.
+7.  Press F5 to run the project
 ![sample screen](http://www.opengl-tutorial.org/wp-content/uploads/2011/04/empty_window.png)
-7.  You can also launch any tutorial from inside Visual Studio. Right-click on Playground once, “Choose as startup project”. You can now run and debug the code by pressing F5.
 
 ## ~~Building on Linux~~
 
