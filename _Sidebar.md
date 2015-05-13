@@ -1,7 +1,7 @@
 
 *  [Home](https://github.com/xposure/opengl-tutorial-csharp/wiki)
-*  Basic OpenGL
-  *  T1 : Opening a window
+*  [Basic OpenGL](https://github.com/xposure/opengl-tutorial-csharp/wiki/Basic-OpenGL)
+  *  T1 : [Opening a window](https://github.com/xposure/opengl-tutorial-csharp/wiki/Tutorial-1:-Opening-a-window)
   *  T2 : The first triangle
   *  T3 : Matrices
   *  T4 : A Colored Cube
