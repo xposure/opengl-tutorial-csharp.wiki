@@ -186,7 +186,8 @@ namespace T1___Opening_a_window
                     //we need to poll the current keyboard state
                     keyboard = OpenTK.Input.Keyboard.GetState();
                 }   // Check if the ESC key was pressed or the window was closed
-                while (!keyboard[Key.Escape]);
+                    // Also make sure they didn't click the "X" to close the window
+                while (!game.IsExiting && !keyboard[Key.Escape]);
             }
         }
     }
