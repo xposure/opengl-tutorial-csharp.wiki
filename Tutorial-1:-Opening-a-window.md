@@ -1,15 +1,16 @@
 
 * [Introduction](#introduction)
 * [Prerequisites](#prerequisites)
+  * [OpenTK 1.1](#opentk-1-1)
+  * [Visual Studio](#visual-studio)
 * [Forget Everything](#forget-everything)
 * [Building the tutorials](#building-the-tutorials)
-  * Building on Windows
-  * Building on Linux
-  * Building on Mac
-  * Note for Code::Blocks
-*  Running the tutorials
-*  How to follow these tutorials
-*  Opening a window
+  * [Building on Windows](#building-on-windows)
+  * ~~Building on Linux~~
+  * ~~Building on Mac~~
+*  [Running the tutorials](#running-the-tutorials)
+*  [How to follow these tutorials](#how-to-follow-these-tutorials)
+*  [Opening a window](#opening-a-window)
 
 
 # Introduction
@@ -20,7 +21,17 @@ Before jumping into OpenGL, you will first learn how to build the code that goes
 
 # Prerequisites
 
-No special prerequisite is needed to follow these tutorials. Experience with any programming langage ( C, Java, Lisp, Javascript, whatever ) is better to fully understand the code, but not needed ; it will merely be more complicated to learn two things at the same time.
+## OpenTK 1.1
+
+This is a wrapper for .NET to give you access to all the OpenGL commands. You can grab it from [here](http://www.opentk.com/).
+
+## Visual Studio
+
+This series will use Visual Studio 2013 Community Edition which can be found [here](https://www.visualstudio.com/en-us/downloads/download-visual-studio-vs.aspx).
+
+## Experience
+
+Experience with any programming language ( C, Java, Lisp, Javascript, whatever ) is better to fully understand the code, but not needed ; it will merely be more complicated to learn two things at the same time.
 
 All tutorials are written in “C#” : Lots of effort has been made to make the code as simple as possible. No templates or classes. This way, you will be able to understand everything even if you only know Java.
 
@@ -31,13 +42,44 @@ If you know about something that looks like glBegin(), forget it. Here you will 
 
 # Building the tutorials
 
-All tutorials can be built on Windows, Linux and Mac. For all these platforms, the procedure is roughly the same :
+All tutorials can be built on Windows ~~, Linux, and MAC~~:
 
-*  update your drivers !! doooo it. You’ve been warned.
-*  Download a compiler, if you don’t already have one.
-*  Install CMake
-*  Download the source code of the tutorials
-*  Generate a project using CMake
-*  Build the project
-*  Play with the samples !
-*  Detailed procedures will now be given for each platform. Adaptations may be required. If unsure, read the instruction for Windows and try to adapt them.
+1.  Update your drivers !! doooo it. You’ve been warned.
+2.  Download visual studio express or community edition
+3.  Download the source code of the tutorials
+4.  Build the project
+5.  Play with the samples !
+
+## Building on Windows
+
+1.  Updating your drivers should be easy. Just go to NVIDIA’s or AMD’s website and download the drivers. If unsure about your GPU model : Control Panel -> System and Security -> System -> Device Manager -> Display adapter. If you have an integrated Intel GPU, drivers are usually provided by your OEM (Dell, HP, …).
+2.  We suggest using Visual Studio 2010+ Express as a compiler. You can download it for free here.
+3.  Check out the source code, for instance in `C:\Users\XYZ\Projects\OpenGLTutorials\`.
+4.  Open `C:\Users\XYZ\Projects\OpenGLTutorials\`. You will see a `Tutorials.sln` file : open it with Visual Studio.
+5.  In the Build menu, click Build All. Every tutorial and dependency will be compiled. Each executable will also be copied back into `C:\Users\XYZ\Projects\OpenGLTutorials\` . Hopefuly no error occurs.
+6.  Open C:\Users\XYZ\Projects\OpenGLTutorials\playground, and launch playground.exe. A black window should appear.
+![sample screen](http://www.opengl-tutorial.org/wp-content/uploads/2011/04/empty_window.png)
+7.  You can also launch any tutorial from inside Visual Studio. Right-click on Playground once, “Choose as startup project”. You can now run and debug the code by pressing F5.
+
+## ~~Building on Linux~~
+
+## ~~Building on MAC~~
+
+# Running the tutorials
+
+You can run the tutorials directly from the directory : simply double-click on the executable. If you like command line best, cd to the right directory.
+
+You can also run the tutorials from the IDE by right clicking a project and selecting it as the start up project.
+
+# How to follow these tutorials
+
+Each tutorial comes with its source code and data, which can be found in tutorialXX/. However, you will never modify these projects : they are for reference only. Open playground/playground.cpp, and tweak this file instead. Torture it in any way you like. If you are lost, simply cut’n paste any tutorial in it, and everything should be back to normal.
+
+We will provide snippets of code all along the tutorials. Don’t hesitate to cut’n paste them directly in the playground while you’re reading : experimentation is good. Avoid simply reading the finished code, you won’t learn a lot this way. Even with simple cut’n pasting, you’ll get your boatload of problems.
+
+# Opening a window
+
+Finally ! OpenGL code !
+Well, not really. All tutorials show you the “low level” way to do things, so that you can see that no magic happens. But this part is actually very boring and useless, so we will use GLFW, an external library, to do this for us instead. If you really wanted to, you could use the Win32 API on Windows, the X11 API on Linux, and the Cocoa API on Mac; or use another library like SFML, FreeGLUT, SDL, … see the Links page.
+
+Ok, let’s go. First, we’ll have to deal with dependencies : we need some basic stuff to display messages in the console :
