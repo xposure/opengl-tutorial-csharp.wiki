@@ -63,6 +63,7 @@ Follow these steps if you would like to checkout the completed source code and t
 6.  Set playground as the default start up project by right clicking it and selecting the option.
 7.  Press F5 to run the project
 ![sample screen](http://www.opengl-tutorial.org/wp-content/uploads/2011/04/empty_window.png)
+You will see an empty window like this and can press escape to quit.
 
 ## ~~Building on Linux~~
 
