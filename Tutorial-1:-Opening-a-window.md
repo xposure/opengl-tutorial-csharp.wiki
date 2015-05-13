@@ -98,8 +98,50 @@ We will provide snippets of code all along the tutorials. Don’t hesitate to cu
 Finally ! OpenGL code !
 Well, not really. All tutorials show you the “low level” way to do things, so that you can see that no magic happens.
 
-Ok, let’s go. First, we’ll have to deal with dependencies : we need some basic stuff to display messages in the console :
+Ok, let’s go. First we need to open up `program.cs` and set the correct `using` statements, they should look like this.
 
 ```csharp
-asdf
+using System;
+using System.Runtime.InteropServices;
+using OpenTK;
+using OpenTK.Graphics;
+using OpenTK.Graphics.OpenGL;
 ```
+
+We can add this to get our first OpenGL window!
+
+```csharp
+using (var game = new GameWindow(1024, 768,                     //ask for this window size
+                                 GraphicsMode.Default,          //opentk picks the default format
+                                 "Tutorial 01",                 //title in the window
+                                 GameWindowFlags.Default,       //creates a default window style
+                                 DisplayDevice.Default,         //tells it to pick the default monitor
+                                 3,3,                           //we want opengl 3.3
+                                 GraphicsContextFlags.Default   //default context
+                                ))
+{
+    game.Visible = true;   //show the window
+
+}
+```
+
+Build this and run. A window should appear, and be closed right away. Of course ! We need to wait until the user hits the Escape key :
+
+```csharp
+//variable to store the latest keyboard state
+KeyboardState keyboard;
+do
+{
+    // Draw nothing, see you in tutorial 2 !
+
+    // Swap buffers
+    game.SwapBuffers();
+    game.ProcessEvents();
+
+    //we need to poll the current keyboard state
+    keyboard = OpenTK.Input.Keyboard.GetState();
+}   // Check if the ESC key was pressed or the window was closed
+while (!keyboard[Key.Escape]);
+```
+
+And this concludes our first tutorial ! In Tutorial 2, you will learn how to actually draw a triangle.
