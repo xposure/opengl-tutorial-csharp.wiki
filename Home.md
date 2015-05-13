@@ -3,7 +3,7 @@ These tutorials were taken from www.opengl-tutorial.org and converted to OpenTK 
 
 *  Home
   *  [Basic OpenGL](https://github.com/xposure/opengl-tutorial-csharp/wiki/Basic-OpenGL)
-    *  Tutorial 1 : Opening a window
+    *  [Tutorial 1 : Opening a window](https://github.com/xposure/opengl-tutorial-csharp/wiki/Tutorial-1:-Opening-a-window)
     *  Tutorial 2 : The first triangle
     *  Tutorial 3 : Matrices
     *  Tutorial 4 : A Colored Cube
