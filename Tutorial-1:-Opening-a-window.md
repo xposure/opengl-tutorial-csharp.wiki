@@ -102,11 +102,9 @@ Ok, let’s go. First we need to open up `program.cs` and set the correct `using
 
 ```csharp
 using System;
-using System.Runtime.InteropServices;
 using OpenTK;
 using OpenTK.Input;
 using OpenTK.Graphics;
-using OpenTK.Graphics.OpenGL;
 ```
 
 We can add this to get our first OpenGL window!
