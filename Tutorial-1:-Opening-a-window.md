@@ -150,7 +150,7 @@ And this concludes our first tutorial ! In Tutorial 2, you will learn how to act
 
 Here is the final output...
 
-```csharp
+```cs
 using System;
 using OpenTK;
 using OpenTK.Input;
