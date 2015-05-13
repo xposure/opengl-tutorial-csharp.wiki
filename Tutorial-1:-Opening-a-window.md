@@ -104,6 +104,7 @@ Ok, let’s go. First we need to open up `program.cs` and set the correct `using
 using System;
 using System.Runtime.InteropServices;
 using OpenTK;
+using OpenTK.Input;
 using OpenTK.Graphics;
 using OpenTK.Graphics.OpenGL;
 ```
