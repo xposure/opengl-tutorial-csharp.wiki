@@ -10,8 +10,8 @@
   *  T7 : Model loading
   *  T8 : Basic shading
 *  Intermediate Tutorials
-  *  T9 : VBO Indexing
-  *  T10 : Transparency
+  *  9.  VBO Indexing
+  *  10.  Transparency
   *  T11 : 2D text
   *  T12 : OpenGL Extensions
   *  T13 : Normal Mapping
