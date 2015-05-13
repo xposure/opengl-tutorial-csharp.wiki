@@ -1,7 +1,7 @@
 
 * [Introduction](#introduction)
 * [Prerequisites](#prerequisites)
-  * [OpenTK 1.1](#opentk-1-1)
+  * [OpenTK 1.1](#opentk-11)
   * [Visual Studio](#visual-studio)
 * [Forget Everything](#forget-everything)
 * [Building the tutorials](#building-the-tutorials)
@@ -10,6 +10,7 @@
   * ~~Building on Mac~~
 *  [Running the tutorials](#running-the-tutorials)
 *  [How to follow these tutorials](#how-to-follow-these-tutorials)
+*  [Starting from scratch](#starting-from-scratch)
 *  [Opening a window](#opening-a-window)
 
 
@@ -27,7 +28,7 @@ This is a wrapper for .NET to give you access to all the OpenGL commands. You ca
 
 ## Visual Studio
 
-This series will use Visual Studio 2013 Community Edition which can be found [here](https://www.visualstudio.com/en-us/downloads/download-visual-studio-vs.aspx).
+This series will use Visual Studio 2013 Community Edition which can be found [here](https://www.visualstudio.com/en-us/downloads/download-visual-studio-vs.aspx). Visual Studio 2010 or later should also work without any changes.
 
 ## Experience
 
@@ -77,9 +78,28 @@ Each tutorial comes with its source code and data, which can be found in tutoria
 
 We will provide snippets of code all along the tutorials. Don’t hesitate to cut’n paste them directly in the playground while you’re reading : experimentation is good. Avoid simply reading the finished code, you won’t learn a lot this way. Even with simple cut’n pasting, you’ll get your boatload of problems.
 
+# Starting from scratch
+
+1.  First thing you want to do is open up Visual Studio.
+2.  Next go to `File` -> `New` -> `Project`
+3.  Select a Visual C# Console Application
+4.  For the `Name` you can put `T1 - Opening a window`
+5.  For the location you can set it where ever you like, the default should be `c:\users\<YOUR_USER>\documents\visual studio 2013\Projects\` which is what we will use
+6.  Check `Create directory for solution`
+7.  For the solution name, we will set it to `OpenGLTutorials`
+8.  Last we need to add a reference to OpenTK to our project, you will have to do this every time you start a new tutorial, so remember these steps.
+  1.  Right click `References` under `T1 - Opening a window` and select `Add Reference`
+  2.  Next you want to make sure that `Assemblie` -> `Framework` is selected and in the search assemblies on the right, type `opentk`. Note: If there is more than one listed, take the latest 1.1 version, for example, mine is `File Version: 1.1.1664.6217`
+  3.  Check the correct `OpenTK` entry and click `OK`
+9.  You are now ready for your first tutorial
+
 # Opening a window
 
 Finally ! OpenGL code !
-Well, not really. All tutorials show you the “low level” way to do things, so that you can see that no magic happens. But this part is actually very boring and useless, so we will use GLFW, an external library, to do this for us instead. If you really wanted to, you could use the Win32 API on Windows, the X11 API on Linux, and the Cocoa API on Mac; or use another library like SFML, FreeGLUT, SDL, … see the Links page.
+Well, not really. All tutorials show you the “low level” way to do things, so that you can see that no magic happens.
 
 Ok, let’s go. First, we’ll have to deal with dependencies : we need some basic stuff to display messages in the console :
+
+```csharp
+asdf
+```
